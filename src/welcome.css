@@ -1,0 +1,45 @@
+.welcome {
+  height: 100vh;              /* Full screen height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;    /* Center vertically */
+  align-items: center;        /* Center horizontally */
+  text-align: center;
+}
+
+.welcome button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+body {
+  margin: 0;
+}
+.welcome button {
+  padding: 8px 16px;     /* smaller size */
+  font-size: 14px;       /* reduce text size */
+  border-radius: 6px;    /* nice rounded corners */
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+.welcome button:hover {
+  background-color: #45a049;
+}
+.welcome button {
+  padding: 20px 40px;
+  font-size: 13px;
+}
+.welcome button {
+  width: auto;          /* 🔥 Important */
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
